@@ -1,8 +1,13 @@
 name: Publicar historias
 
+# Sin horario desde diciembre de 2026: las historias de Dental Ciudad las publica
+# Redes Automaticas. Este publicador venia corriendo cada dia con las llaves de
+# Instagram vencidas (7/11/2026): fallaba, mandaba el mail de fallo y aun asi
+# subia una historia a las paginas de Facebook sin anotarla en el historial.
+# Queda solo a mano. Para volver al horario: reponer debajo de "on:" las lineas
+#   schedule:
+#     - cron: "0 11 * * *"
 on:
-  schedule:
-    - cron: "0 11 * * *"
   workflow_dispatch:
 
 permissions:
